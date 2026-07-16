@@ -1,0 +1,51 @@
+﻿title,link,score,comments,author
+"Announcement: We've Updated The Rules, and April Is Finally Over",/r/programming/comments/1tlh5aj/announcement_weve_updated_the_rules_and_april_is/,938,161 komentar,ChemicalRascal
+Cursor 0day: When Full Disclosure Becomes the Only Protection Left,https://mindgard.ai/blog/cursor-0day-when-full-disclosure-becomes-the-only-protection-left,102,26 komentar,alexeyr
+Jurassic Park computers in excruciating detail,https://fabiensanglard.net/jurrasic_park_computers/index.html,151,8 komentar,namanyayg
+SQLite should have (Rust-style) editions,https://mort.coffee/home/sqlite-editions/,21,15 komentar,mort96
+We compiled our TypeScript parser to WASM,https://encore.dev/blog/typescript-parser-wasm,17,11 komentar,TheSwedeheart
+Dan Smith from OpenJDK -- Identifying JDK value class candidates,https://mail.openjdk.org/archives/list/core-libs-dev@openjdk.org/thread/Y72NRXM7KYBX43OKYBQMVKOZDWKG4MHS/,•,komentar,davidalayachew
+End-to-end encrypted secret sharing with the Web Crypto API,https://notnotp.com/notes/end-to-end-encrypted-secret-sharing-with-the-web-crypto-api/,47,3 komentar,Opposite-Gur9623
+How we rebuilt our notification platform to fanout millions of notifications without timing out,https://www.patreon.com/engineering/posts/how-we-scaled-notifs-with-fanout-162544709,149,19 komentar,patreon-eng
+git rebase -i is not that scary,https://cachebag.sh/journal/interactive-rebasing/,330,243 komentar,cachebags
+Requisites change while you iterate: Lessons I learned from building a concurrent DevOps tool for automatically triggering GitHub workflows,https://nilirad.dev/blog/commit-bridge-intro/,5,komentar,nilirad
+Ban commits/transactions using AST analysis and linters,https://www.droppedasbaby.com/posts/db-commits/?utm_source=reddit&utm_content=r_programming,23,21 komentar,droppedasbaby
+A Tree and a Server Walk Into a Core...,https://www.chiply.dev/post-july-emacs-carnival,4,komentar,misterchiply
+"The Order of Data: defaults, performance, determinism & paging",https://binaryigor.com/the-order-of-data.html,6,komentar,BinaryIgor
+HTTP gets a QUERY method so complex searches can stop pretending to be POST,https://www.theregister.com/devops/2026/07/13/http-gets-a-query-method-so-complex-searches-can-stop-pretending-to-be-post/5270192,1748,243 komentar,stronghup
+How Linux runs a virtual machine as a process,https://www.youtube.com/watch?v=tjiK4PRdyPk,0,komentar,Ok_Marionberry8922
+How would I go about creating a port of adobe flash for android or web browser,https://archive.org/details/Adobe_Flash_Professional_CS6_91054364_2-12_Adobe_Inc._2012,0,3 komentar,HumbleEbb9857
+How I Shipped 341 MB of JSON Through Google Apps Script,https://blog.wurkspaces.dev/how-i-shipped-341-mb-of-json-through-google-apps-script-and-lived-to-tell-the-tale-ea364effc8b2?source=friends_link&sk=3c0529158cf981f3a5ea00ecf8e162d0,0,1 komentar,Happycodeine
+The git history command deserves more attention,https://lalitm.com/post/git-history/,228,31 komentar,mitousa
+ASMR: Building a TCP Chat Application in Go,https://youtu.be/6StBVHIos8I,0,4 komentar,Nouman-Rahman
+Beautiful Type Erasure with C++26 Reflection,https://ryanjk5.github.io/posts/rjk-duck/,20,2 komentar,Ok_Statistician_781
+How to add validations without adding code in C# .NET,https://www.kalandra.tech/blog/zero-code-validations-in-your-dotnet-api/,8,6 komentar,Kal1boy
+OpenJDK's Project Valhalla -- New candidate JEP: 401: Value Objects (Preview),https://mail.openjdk.org/archives/list/valhalla-dev@openjdk.org/thread/IUNJJ3WP3X3XHP3QZTXXSSCPKFDNTK3W/,5,3 komentar,davidalayachew
+two case studies of NaN,https://sebsite.pw/w/20260709-nan.html,37,1 komentar,Dear-Economics-315
+Writing a bindless GPU abstraction layer,https://www.kevin-gibson.com/blog/writing-a-bindless-gpu-abstraction-layer/,31,1 komentar,Dear-Economics-315
+DConf '25 | Building a 3D Game Engine with D | Lewis Nicolle,https://youtu.be/P6M_psWzo60,10,2 komentar,aldacron
+Cloudflare announced Meerkat: an experiment in global consensus,https://youtu.be/zANqSWTCNzA,0,komentar,mostaptname
+Cloudflare Identifies Race Condition in hyper’s HTTP/1 Implementation,https://www.infoq.com/news/2026/07/cloudflare-hyper-bug-fix/,153,17 komentar,Ok_Stomach6651
+"How I created CSS-DOS - the '80s PC implemented in pure CSS, booting Windows 1.0",http://css-dos.ahmedamer.co.uk/#about/how,41,20 komentar,Putrid-Bench5056
+When Is Software Illegal? The History Of Code & Free Speech,https://www.youtube.com/watch?v=cUEc2pN_kaU,0,2 komentar,Mynameis__--__
+MorphoHDL: a minimalistic language for growing circuits,https://paradigms-of-intelligence.github.io/morpho/,8,komentar,BlondieCoder
+VINs: The Encoding Stamped Into Steel,https://cargurus.dev/2026/04/29/vins-the-encoding-stamped-into-steel/,172,38 komentar,bezomaxo
+GitHub token leak found by Korean police,https://www.chosun.com/english/national-en/2026/07/14/QARGFMJW2VEKVOF7ZUO7TGSCII/,6,2 komentar,MirdovKron
+Using self-hosted Umami for iOS app analytics,https://hjerpbakk.com/blog/2026/07/14/umami-for-apps,0,komentar,Sankra
+"GhostLock, a stack-UAF that has existed in ALL Linux distributions for 15 years",https://nebusec.ai/research/ionstack-part-2/,37,1 komentar,mitousa
+Why design matters for a web framework: a 7-year evolution,https://wasp.sh/blog/2026/07/13/why-design-matters-for-a-web-framework,0,1 komentar,matijash
+Converting colors in JS at 6 billion operations per second,https://dkryaklin.com/blog/colordx-gpu,24,7 komentar,Either_Collection349
+A peek into Reddit's anti-spam internals,https://lyra.horse/blog/2026/06/reddit-spam-internals/,143,31 komentar,NXGZ
+Prefer STRICT tables in SQLite,https://evanhahn.com/prefer-strict-tables-in-sqlite/,341,107 komentar,mitousa
+Python Is So Slow. Can Julia Solve the Two-Language Problem?,https://www.wired.com/story/python-is-so-slow-can-julia-solve-the-two-language-problem/,0,19 komentar,araujoms
+C3 0.8.2 A modest improvement,https://c3-lang.org/blog/0_8_2_a_modest_improvement/,51,5 komentar,Nuoji
+Integrating .NET GC in your C++ application,https://kant2002.github.io/en/dotnet/open-source/2026/07/12/dotnet-gc.html,14,4 komentar,kant2002
+JavaScript Magic Objects,https://noeldemartin.com/blog/programming-patterns-magic-objects,0,1 komentar,noeldemartin
+Official jscrambler npm Package Compromised at 8.14.0,https://safedep.io/jscrambler-npm-supply-chain-compromise/,197,25 komentar,BattleRemote3157
+How Container Networking Works: Building a Bridge Network From Scratch,https://labs.iximiuz.com/tutorials/container-networking-from-scratch,277,11 komentar,iximiuz
+"Programs, Not Objects: How I Stopped Designing Architecture and Started Writing a 3D Editor",https://alexsyniakov.com/2026/07/11/programs-not-objects-how-i-stopped-designing-architecture-and-started-writing-a-3d-editor/,121,55 komentar,TheBear_at_SBB
+"Self-hosting Umami analytics on Cloudflare, Fly, and Supabase",https://hjerpbakk.com/blog/2026/07/11/self-hosting-umami,7,komentar,Sankra
+Quantum Computers Are Not a Threat to 128-bit Symmetric Keys,https://words.filippo.io/128-bits/,208,128 komentar,fagnerbrack
+Good Tools Are Invisible,https://www.gingerbill.org/article/2026/07/10/good-tools-are-invisible/,282,145 komentar,gingerbill
+Postgres is enough for more than we admit,https://postgresisenough.dev,617,120 komentar,danieltabrizian
+Google pays $250K for Linux vulnerability allowing guest VM escapes,https://arstechnica.com/security/2026/07/high-severity-guest-vm-escape-is-1-of-2-linux-vulnerabilities-to-surface-this-week/,824,47 komentar,CircumspectCapybara
